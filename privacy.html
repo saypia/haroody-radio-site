@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 · 하루디 라디오</title>
+<style>
+  body { margin: 0; font-family: -apple-system, "Segoe UI", "Malgun Gothic", sans-serif; line-height: 1.7; color: #1d1d1f; background: #fafafa; }
+  main { max-width: 640px; margin: 0 auto; padding: 40px 20px 60px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  .sub { color: #666; margin: 0 0 28px; }
+  h2 { font-size: 18px; margin: 28px 0 8px; }
+  ul { padding-left: 20px; }
+  a { color: #2563eb; }
+  footer { margin-top: 40px; font-size: 14px; color: #888; }
+</style>
+</head>
+<body>
+<main>
+  <h1>개인정보처리방침</h1>
+  <p class="sub">하루디 라디오 · 시행일 2026년 12월 28일</p>
+
+  <p>
+    하루디 라디오(이하 "앱")는 개인이 만든 비상업 안드로이드 앱입니다.
+    앱은 개발자 서버를 두지 않으며, 사용자의 개인정보를 개발자가 수집하거나 보관하지 않습니다.
+  </p>
+
+  <h2>1. 앱이 기기에 저장하는 정보</h2>
+  <ul>
+    <li>라디오 즐겨찾기, 팟캐스트 구독 목록</li>
+    <li>팟캐스트 회차별 들은 위치, 다 들음 표시, 최근 들은 기록</li>
+    <li>화면 테마·음질·자동 재생 같은 앱 설정</li>
+  </ul>
+  <p>이 정보는 사용자의 기기 안에만 저장되며, 앱을 지우면 함께 지워집니다.</p>
+
+  <h2>2. 구글 드라이브 연결 (선택)</h2>
+  <p>
+    사용자가 설정에서 구글 계정을 연결하면, 위 1번의 정보가 그 사용자의
+    <b>구글 드라이브 앱 전용 숨김 폴더(appDataFolder)</b>에 저장되어 다른 기기와 동기화됩니다.
+  </p>
+  <ul>
+    <li>앱이 요청하는 권한은 <code>drive.appdata</code> 하나뿐입니다. 이 권한으로는 앱이 만든 숨김 폴더만 읽고 쓸 수 있으며, 사용자의 다른 드라이브 파일은 보거나 바꿀 수 없습니다.</li>
+    <li>연결된 계정을 화면에 보여 주기 위해 구글 계정 이메일 주소를 기기 안에서만 사용합니다. 외부로 보내지 않습니다.</li>
+    <li>저장된 데이터는 사용자 본인의 구글 드라이브에 있으며, 개발자는 이 데이터에 접근할 수 없습니다.</li>
+    <li>앱의 구글 사용자 데이터 사용은 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>(제한적 사용 요건 포함)을 따릅니다.</li>
+  </ul>
+
+  <h2>3. 외부 서비스와의 통신</h2>
+  <p>
+    라디오 방송과 팟캐스트를 재생하기 위해 앱은 각 방송사의 스트리밍 서버, 팟캐스트 제공자의 서버,
+    Apple 팟캐스트 검색 서비스에 직접 연결합니다. 이때 일반적인 인터넷 통신과 같이
+    사용자의 IP 주소 등이 해당 서비스에 전달될 수 있으며, 그 처리는 각 서비스의 방침을 따릅니다.
+  </p>
+
+  <h2>4. 수집하지 않는 것</h2>
+  <ul>
+    <li>광고, 사용 통계 분석, 위치 정보 수집을 하지 않습니다.</li>
+    <li>어떤 정보도 제3자에게 판매하거나 제공하지 않습니다.</li>
+  </ul>
+
+  <h2>5. 삭제 방법</h2>
+  <ul>
+    <li>앱 설정에서 구글 드라이브 연결을 끊을 수 있습니다.</li>
+    <li>드라이브에 저장된 데이터는 구글 드라이브 웹 → 설정 → 앱 관리 → 하루디 라디오 → 옵션 → "숨겨진 앱 데이터 삭제"로 지울 수 있습니다.</li>
+    <li>구글 계정 → 보안 → 내 계정에 액세스할 수 있는 서드 파티 앱에서 하루디 라디오의 권한을 언제든 취소할 수 있습니다.</li>
+    <li>기기에 저장된 정보는 앱을 지우면 모두 지워집니다.</li>
+  </ul>
+
+  <h2>6. 문의</h2>
+  <p><a href="https://github.com/saypia/haroody-radio-site/issues">GitHub 이슈</a>로 남겨 주세요.</p>
+
+  <footer><a href="./">하루디 라디오 소개로 돌아가기</a></footer>
+</main>
+</body>
+</html>
